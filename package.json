@@ -1,0 +1,16 @@
+{
+  "name": "service-ops-dashboard",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --workspace frontend\" \"npm run dev --workspace backend\"",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "jest": "^30.5.2"
+  }
+}
